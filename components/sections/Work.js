@@ -7,14 +7,14 @@ import SectionHead from "@/components/ui/SectionHead";
 const projects = [
   {
     ordinal: "01",
-    title: "Kanga Archive",
-    platform: "Web",
+    title: "Salama Pass",
+    platform: "Web · PWA",
     status: "In progress",
-    stack: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle"],
-    cover: "/work/kanga-archive.webp",
-    alt: "The saying Haba na haba hujaza kibaba on a cloth-like band between two rows of spots, above Reveal what it says and Try another buttons, on sand with a few guineafowl spots",
+    stack: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle", "Better Auth"],
+    cover: "/work/salama-pass.webp",
+    alt: "A guard's phone at the Mvule Gardens main gate checking pass GATE-2345: Admit, signature valid, visitor Amina Otieno visiting Unit A1, with a Log entry button",
     description:
-      "Kanga cloth carries a printed Swahili proverb — the pattern and the message are one object. An interactive archive of the designs, their sayings, and what they mean.",
+      "Visitor management for gated estates, replacing the paper logbook. Residents pre-approve visitors with short-lived signed passes, guards check them on a phone even with no signal, and every entry lands in a tamper-evident audit log.",
   },
   {
     ordinal: "02",
